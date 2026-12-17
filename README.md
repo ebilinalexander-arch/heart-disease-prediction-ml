@@ -82,6 +82,15 @@ Precision, recall and F1-score refer to class 1.
    and place it in the project folder.
 5. Open heart_disease_project.ipynb.
 6. Run all notebook cells to reproduce the analysis.
+## Dataset
+
+The heart disease dataset was provided by the
+course instructor at Durham College for academic
+purposes.
+
+The original dataset is not included in this
+repository because redistribution permission
+has not been confirmed.
 ## Disclaimer
 
 This project is for educational purposes only
