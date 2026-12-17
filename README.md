@@ -70,7 +70,18 @@ Precision, recall and F1-score refer to class 1.
 - Classification
 - Model Evaluation
 - Problem Solving
+## How to Run This Project
 
+1. Clone or download this repository.
+2. Install Python and Jupyter Notebook.
+3. Install the required libraries:
+
+   pip install -r requirements.txt
+
+4. Obtain the authorized heart disease dataset
+   and place it in the project folder.
+5. Open heart_disease_project.ipynb.
+6. Run all notebook cells to reproduce the analysis.
 ## Disclaimer
 
 This project is for educational purposes only
